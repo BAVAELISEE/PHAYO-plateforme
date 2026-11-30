@@ -9,7 +9,7 @@ export const metadata = {
   // Balise de vérification AdSense (apparaît dans le <head>)
   other: { "google-adsense-account": "ca-pub-9390966977716700" },
 };
-
+ 
 export default function RootLayout({ children }) {
   return (
     <html lang="fr">
