@@ -14,12 +14,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="fr">
       <head>
-   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P28D5ZQ9"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P28D5ZQ9"></script>
+     <script>
+     window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+     </script>
 
             {/* Balise <script> classique : elle est écrite directement dans le HTML du <head>
             de toutes les pages, donc Google la voit tout de suite. */}
